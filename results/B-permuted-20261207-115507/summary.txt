@@ -1,0 +1,5 @@
+label: B-permuted  time: 20261207-115507  source: 192.168.11.10  groups: 232.1.2.1 x 64
+groups: 64  L2/L3 agree: 20  redundant (2+ copies): 44  copies crossing L1 uplinks: 108  groups per spine: S1 44, S2 20, S3 44
+L1 uplink tx pps: S1 440, S2 200, S3 440
+spine (S,G) entries forwarding toward each leaf: S1 L2 21 L3 23; S2 L2 20 L3 20; S3 L2 23 L3 21
+compared with results/pred-B-permuted.csv: 64 of 64 groups match

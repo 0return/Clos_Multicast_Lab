@@ -1,0 +1,9 @@
+{
+  "rpfCacheRefreshDelayMsecs":50,
+  "rpfCacheRefreshTimer":0,
+  "rpfCacheRefreshRequests":3,
+  "rpfCacheRefreshEvents":3,
+  "rpfCacheRefreshLast":"00:07:45",
+  "nexthopLookups":0,
+  "nexthopLookupsAvoided":0
+}

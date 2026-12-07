@@ -1,0 +1,93 @@
+# Reference topology for draft-gomez-mboned-clos-multicast-operations,
+# PERMUTED ADDRESSING variant: identical to clos-mcast.clab.yml except that
+# S1, S3 and L3 load their configuration from configs-permuted/, where the
+# L3-S1 and L3-S3 link subnets are swapped. Same lab name, so the same
+# container names and commands apply; destroy one variant before deploying
+# the other.
+# Two-tier Clos fabric: 3 spines, 3 leaves. Source behind L1, receivers behind L2 and L3.
+# Wiring rule: spine Sj eth<i> <-> leaf Li eth<j>. Leaf eth4 faces the host.
+
+name: clos-mcast
+
+topology:
+  nodes:
+    S1: &frr
+      kind: linux
+      image: quay.io/frrouting/frr:10.7.0
+      binds:
+        - configs-permuted/S1/frr.conf:/etc/frr/frr.conf
+        - configs/daemons:/etc/frr/daemons
+        - configs/vtysh.conf:/etc/frr/vtysh.conf
+      sysctls: &frr_sysctls
+        net.ipv4.ip_forward: 1
+        net.ipv4.conf.all.rp_filter: 0
+        net.ipv4.conf.default.rp_filter: 0
+    S2:
+      <<: *frr
+      binds:
+        - configs/S2/frr.conf:/etc/frr/frr.conf
+        - configs/daemons:/etc/frr/daemons
+        - configs/vtysh.conf:/etc/frr/vtysh.conf
+    S3:
+      <<: *frr
+      binds:
+        - configs-permuted/S3/frr.conf:/etc/frr/frr.conf
+        - configs/daemons:/etc/frr/daemons
+        - configs/vtysh.conf:/etc/frr/vtysh.conf
+    L1:
+      <<: *frr
+      binds:
+        - configs/L1/frr.conf:/etc/frr/frr.conf
+        - configs/daemons:/etc/frr/daemons
+        - configs/vtysh.conf:/etc/frr/vtysh.conf
+    L2:
+      <<: *frr
+      binds:
+        - configs/L2/frr.conf:/etc/frr/frr.conf
+        - configs/daemons:/etc/frr/daemons
+        - configs/vtysh.conf:/etc/frr/vtysh.conf
+    L3:
+      <<: *frr
+      binds:
+        - configs-permuted/L3/frr.conf:/etc/frr/frr.conf
+        - configs/daemons:/etc/frr/daemons
+        - configs/vtysh.conf:/etc/frr/vtysh.conf
+
+    src: &host
+      kind: linux
+      image: python:3.12-alpine
+      cmd: sleep infinity
+      binds:
+        - scripts:/scripts
+        - results:/results
+      exec:
+        - ip addr add 192.168.11.10/24 dev eth1
+        - ip route add 192.168.0.0/16 via 192.168.11.1
+    rcv2:
+      <<: *host
+      exec:
+        - ip addr add 192.168.12.10/24 dev eth1
+        - ip route add 192.168.0.0/16 via 192.168.12.1
+    rcv3:
+      <<: *host
+      exec:
+        - ip addr add 192.168.13.10/24 dev eth1
+        - ip route add 192.168.0.0/16 via 192.168.13.1
+
+  links:
+    # Leaf L1
+    - endpoints: ["L1:eth1", "S1:eth1"]
+    - endpoints: ["L1:eth2", "S2:eth1"]
+    - endpoints: ["L1:eth3", "S3:eth1"]
+    # Leaf L2
+    - endpoints: ["L2:eth1", "S1:eth2"]
+    - endpoints: ["L2:eth2", "S2:eth2"]
+    - endpoints: ["L2:eth3", "S3:eth2"]
+    # Leaf L3
+    - endpoints: ["L3:eth1", "S1:eth3"]
+    - endpoints: ["L3:eth2", "S2:eth3"]
+    - endpoints: ["L3:eth3", "S3:eth3"]
+    # Hosts
+    - endpoints: ["L1:eth4", "src:eth1"]
+    - endpoints: ["L2:eth4", "rcv2:eth1"]
+    - endpoints: ["L3:eth4", "rcv3:eth1"]

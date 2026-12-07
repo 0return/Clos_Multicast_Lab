@@ -1,0 +1,5 @@
+ Interface  Neighbor   Uptime    Holdtime  DR Pri  
+ eth1       10.11.3.1  00:01:59  00:01:16  1       
+ eth2       10.12.3.1  00:01:59  00:01:16  1       
+ eth3       10.13.3.1  00:01:59  00:01:16  1       
+

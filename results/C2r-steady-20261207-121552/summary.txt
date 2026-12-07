@@ -1,0 +1,5 @@
+label: C2r-steady  time: 20261207-121552  source: 192.168.11.10  groups: 232.1.4.1 x 64
+groups: 64  L2/L3 agree: 64  redundant (2+ copies): 0  copies crossing L1 uplinks: 64  groups per spine: S1 13, S2 28, S3 23
+L1 uplink tx pps: S1 130, S2 280, S3 230
+spine (S,G) entries forwarding toward each leaf: S1 L2 13 L3 13; S2 L2 28 L3 28; S3 L2 23 L3 23
+compared with results/pred-C2-steady.csv: 64 of 64 groups match

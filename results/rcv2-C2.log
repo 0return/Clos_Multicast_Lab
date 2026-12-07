@@ -1,0 +1,22 @@
+joined (192.168.11.10, 232.1.4.1..232.1.4.64) on 192.168.12.10
+17:06:45 groups receiving: 64/64 packets in last 5s: 3142 lost: 0 in 0 groups
+17:06:50 groups receiving: 64/64 packets in last 5s: 3200 lost: 0 in 0 groups
+17:06:55 groups receiving: 64/64 packets in last 5s: 3136 lost: 0 in 0 groups
+17:07:00 groups receiving: 64/64 packets in last 5s: 3200 lost: 0 in 0 groups
+17:07:05 groups receiving: 64/64 packets in last 5s: 3199 lost: 0 in 0 groups
+17:07:10 groups receiving: 64/64 packets in last 5s: 3137 lost: 0 in 0 groups
+17:07:15 groups receiving: 64/64 packets in last 5s: 3200 lost: 0 in 0 groups
+17:07:20 groups receiving: 64/64 packets in last 5s: 3136 lost: 0 in 0 groups
+17:07:25 groups receiving: 64/64 packets in last 5s: 3204 lost: 0 in 0 groups
+17:07:30 groups receiving: 64/64 packets in last 5s: 3196 lost: 0 in 0 groups
+17:07:35 groups receiving: 64/64 packets in last 5s: 3136 lost: 0 in 0 groups
+17:07:40 groups receiving: 64/64 packets in last 5s: 3197 lost: 0 in 0 groups
+17:07:45 groups receiving: 64/64 packets in last 5s: 3138 lost: 0 in 0 groups
+17:07:50 groups receiving: 64/64 packets in last 5s: 3201 lost: 0 in 0 groups
+17:07:55 groups receiving: 64/64 packets in last 5s: 3200 lost: 0 in 0 groups
+17:08:00 groups receiving: 64/64 packets in last 5s: 3136 lost: 0 in 0 groups
+17:08:05 groups receiving: 64/64 packets in last 5s: 3202 lost: 0 in 0 groups
+17:08:10 groups receiving: 64/64 packets in last 5s: 3134 lost: 0 in 0 groups
+17:08:15 groups receiving: 64/64 packets in last 5s: 3200 lost: 0 in 0 groups
+17:08:20 groups receiving: 64/64 packets in last 5s: 3137 lost: 0 in 0 groups
+17:08:25 groups receiving: 64/64 packets in last 5s: 3200 lost: 0 in 0 groups

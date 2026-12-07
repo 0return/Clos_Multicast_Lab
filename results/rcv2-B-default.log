@@ -1,0 +1,12 @@
+joined (192.168.11.10, 232.1.2.1..232.1.2.64) on 192.168.12.10
+16:50:02 groups receiving: 64/64 packets in last 5s: 838 lost: 0 in 0 groups
+16:50:07 groups receiving: 64/64 packets in last 5s: 3139 lost: 0 in 0 groups
+16:50:12 groups receiving: 64/64 packets in last 5s: 3198 lost: 0 in 0 groups
+16:50:16 groups receiving: 64/64 packets in last 5s: 3135 lost: 0 in 0 groups
+16:50:22 groups receiving: 64/64 packets in last 5s: 3203 lost: 0 in 0 groups
+16:50:27 groups receiving: 64/64 packets in last 5s: 3198 lost: 0 in 0 groups
+16:50:32 groups receiving: 64/64 packets in last 5s: 3138 lost: 0 in 0 groups
+16:50:37 groups receiving: 64/64 packets in last 5s: 3200 lost: 0 in 0 groups
+16:50:41 groups receiving: 64/64 packets in last 5s: 3135 lost: 0 in 0 groups
+16:50:47 groups receiving: 64/64 packets in last 5s: 3198 lost: 0 in 0 groups
+16:50:51 groups receiving: 64/64 packets in last 5s: 3138 lost: 0 in 0 groups

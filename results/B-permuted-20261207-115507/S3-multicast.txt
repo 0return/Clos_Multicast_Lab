@@ -1,0 +1,33 @@
+Router MLAG Role: NONE
+Mroute socket descriptor: 14(default)
+PIM Register socket descriptor: 13(default)
+Mroute socket uptime: 00:03:47
+
+Zclient update socket: 16 failures=0
+Zclient lookup socket: 19 failures=0
+
+Maximum highest VifIndex: 31
+
+Upstream Join Timer: 60 secs
+Join/Prune Holdtime: 210 secs
+PIM ECMP: Enable
+PIM ECMP Rebalance: Disable
+
+RPF Cache Refresh Delay:    50 msecs
+RPF Cache Refresh Timer:    0 msecs
+RPF Cache Refresh Requests: 3
+RPF Cache Refresh Events:   3
+RPF Cache Refresh Last:     00:03:46
+Nexthop Lookups:            2
+Nexthop Lookups Avoided:    0
+
+Scan OIL - Last: 00:03:46  Events: 3
+MFC Add  - Last: 00:02:53  Events: 44
+MFC Del  - Last: --:--:--  Events: 0
+
+ Interface  Address    ifi  Vif  PktsIn  PktsOut  BytesIn   BytesOut  
+ eth1       10.11.3.0  167  1    71896   0        73909088  0         
+ eth2       10.12.3.0  177  2    0       37582    0         38634296  
+ eth3       10.13.1.0  183  3    0       34314    0         35274792  
+ pimreg     *          3    0    0       0        0         0         
+

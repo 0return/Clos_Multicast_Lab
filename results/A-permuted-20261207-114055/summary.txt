@@ -1,0 +1,5 @@
+label: A-permuted  time: 20261207-114055  source: 192.168.11.10  groups: 232.1.1.1 x 8
+groups: 8  L2/L3 agree: 0  redundant (2+ copies): 8  copies crossing L1 uplinks: 16  groups per spine: S1 8, S2 0, S3 8
+L1 uplink tx pps: S1 82, S2 0, S3 82
+spine (S,G) entries forwarding toward each leaf: S1 L2 8 L3 0; S2 L2 0 L3 0; S3 L2 0 L3 8
+compared with results/pred-A-permuted.csv: 8 of 8 groups match

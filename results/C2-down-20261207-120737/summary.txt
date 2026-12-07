@@ -1,0 +1,5 @@
+label: C2-down  time: 20261207-120737  source: 192.168.11.10  groups: 232.1.4.1 x 64
+groups: 64  L2/L3 agree: 26  redundant (2+ copies): 38  copies crossing L1 uplinks: 102  groups per spine: S1 13, S2 43, S3 46
+L1 uplink tx pps: S1 130, S2 430, S3 460
+spine (S,G) entries forwarding toward each leaf: S1 L2 0 L3 13; S2 L2 27 L3 28; S3 L2 37 L3 23
+compared with results/pred-C2-down.csv: 64 of 64 groups match
